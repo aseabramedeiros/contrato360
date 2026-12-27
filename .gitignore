@@ -1,0 +1,20 @@
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
